@@ -1,0 +1,16 @@
+support,itemsets
+0.7,bread
+0.65,butter
+0.6,eggs
+0.6,milk
+0.45,"bread, butter"
+0.35,"bread, eggs"
+0.4,"bread, milk"
+0.4,"butter, eggs"
+0.3,"butter, milk"
+0.3,"eggs, milk"
+0.25,"bread, butter, eggs"
+0.2,"bread, butter, milk"
+0.15,"bread, eggs, milk"
+0.15,"butter, eggs, milk"
+0.1,"bread, butter, eggs, milk"

@@ -1,0 +1,7 @@
+min_support,algorithm,itemsets,rules
+0.05,apriori,7,12
+0.05,fpgrowth,7,12
+0.1,apriori,7,12
+0.1,fpgrowth,7,12
+0.2,apriori,7,12
+0.2,fpgrowth,7,12
